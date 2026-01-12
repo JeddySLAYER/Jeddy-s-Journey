@@ -3,3 +3,10 @@ npm create vite@latest my-app
 npm install -D tailwindcss @tailwindcss/vite
 
 npm install react-router-dom
+
+npm ls @fortawesome/react-fontawesome
+
+npm install @fortawesome/react-fontawesome @fortawesome/fontawesome-svg-core
+npm install @fortawesome/free-solid-svg-icons
+
+resize-none focus:outline-none focus:ring-2 focus:ring-black
